@@ -1,0 +1,11 @@
+.DS_Store
+.claude/
+art/out/
+art/bake
+art/vox
+art/patch*.py
+art/gift.py
+art/sheet.py
+art/stars.py
+art/final.sh
+art/r.sh
