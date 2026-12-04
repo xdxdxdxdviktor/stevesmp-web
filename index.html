@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="cs"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Steve SMP</title><meta name="description" content="Česko-slovenský Minecraft survival s ekonomikou, aukcemi a eventy. Připoj se na stevesmp.eu.">
+<meta name="theme-color" content="#1c2c86"><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Jersey+10&family=Onest:wght@400;600&display=swap"><link rel="stylesheet" href="style.css"></head>
+<body>
+<div class="stage" aria-hidden="true"><canvas id="c"></canvas><div class="scrim"></div></div>
+<button class="gnome" id="gnome" hidden aria-label="Chytit trpaslíka"></button>
+<header class="top"><a class="logo" href="#spawn">STEVE SMP</a>
+<nav aria-label="Hlavní"><a href="#pripojeni">Jak se připojit</a><a href="#novinky">Novinky</a><a href="#tym">Tým</a><a href="#shop">Shop</a></nav>
+<button class="ip" data-copy="stevesmp.eu">stevesmp.eu</button></header>
+<main>
+<section id="spawn" class="hero"><div class="in"><h1>Přežij zimu<br>na Steve SMP</h1><p class="lead">Česko-slovenský survival s ekonomikou, aukcemi a eventy. Hraješ na Javě i Bedrocku.</p>
+<div class="cta"><button class="btn" data-copy="stevesmp.eu">Zkopírovat adresu</button><a class="btn ghost" href="#pripojeni">Jak se připojit</a></div></div></section>
+
+<section id="pripojeni"><div class="in"><h2>Připoj se<br>za minutu</h2>
+<div class="tabs" role="tablist" aria-label="Verze hry"><button role="tab" id="t-java" aria-controls="p-java" aria-selected="true">Java</button><button role="tab" id="t-bedrock" aria-controls="p-bedrock" aria-selected="false" tabindex="-1">Bedrock</button></div>
+<div role="tabpanel" id="p-java" aria-labelledby="t-java"><ol><li>V Minecraftu otevři Hru více hráčů.</li><li>Klikni na Přidat server.</li><li><span>Vlož adresu <b>stevesmp.eu</b> a hraj.</span></li></ol><button class="btn" data-copy="stevesmp.eu">Zkopírovat adresu</button></div>
+<div role="tabpanel" id="p-bedrock" aria-labelledby="t-bedrock" hidden><ol><li>Klepni na tlačítko. Minecraft se otevře sám.</li><li>Server najdeš v záložce Servery.</li><li>Připoj se a hraj.</li></ol><a class="btn" href="minecraft://?addExternalServer=Steve%20SMP|stevesmp.eu:19132">Přidat server do Minecraftu</a></div>
+</div></section>
+
+<section id="vanoce"><div class="in wide"><h2>Vánoce<br>na serveru</h2><div class="cal" id="cal"></div><p class="tip" id="tip" aria-live="polite">Otevři dnešní okénko. Odměna na tebe čeká přímo ve hře.</p>
+<p class="small">Na spawnu se každé dvě hodiny objeví trpaslík. Tři se schovali i na tomhle webu.</p></div></section>
+
+<section id="novinky"><div class="in"><h2>Co se vykopalo nového</h2>
+<ul class="news"><li><time datetime="2026-12-03">3. 12.</time><div><b>Shop je online</b><span>Nákup ti přijde do hry hned po zaplacení.</span></div></li><li><time datetime="2026-11-29">29. 11.</time><div><b>Vyhrály smart spawnery</b><span>V anketě pro ně hlasovalo 70 % hráčů.</span></div></li><li><time datetime="2026-11-24">24. 11.</time><div><b>Opravy pro Javu i Bedrock</b><span>Attribute swap i scoreboard fungují správně.</span></div></li><li><time datetime="2026-11-23">23. 11.</time><div><b>Vánoční bedna</b><span>Klíč dostanou první tři, kdo najdou trpaslíka.</span></div></li></ul>
+<a class="btn ghost" href="https://www.tiktok.com/@styxi.edits" target="_blank" rel="noopener">Sledovat na TikToku</a></div></section>
+
+<section id="tym"><div class="in"><h2 id="tn" aria-live="polite">Steve_idk</h2><p class="lead" id="tr">Role k doplnění</p><div class="pick" id="pick" role="group" aria-label="Člen týmu"></div></div></section>
+
+<section id="shop"><div class="in"><h2>Podpoř server</h2><div class="goods" id="goods"><button data-i="ranky" aria-pressed="true"><b>VIP ranky</b><span>Nová hodnost na serveru</span></button><button data-i="shardy" aria-pressed="false"><b>Shardy</b><span>Měna do shard shopu</span></button><button data-i="klice" aria-pressed="false"><b>Klíče</b><span>Otevřeš jimi bedny</span></button></div>
+<div class="cta"><button class="btn" data-soon="Odkaz na shop doplníme.">Otevřít shop</button><a class="btn ghost" href="https://ko-fi.com/stevesmp" target="_blank" rel="noopener">Přispět na Ko-fi</a></div></div></section>
+
+<section id="portal"><div class="in"><h2>Vidíme se<br>na spawnu</h2><div class="cta"><button class="btn" data-copy="stevesmp.eu">Zkopírovat adresu</button><button class="btn ghost" data-soon="Odkaz na Discord doplníme.">Discord</button></div>
+<footer>Neoficiální server. Není schválený ani spojený s Mojangem nebo Microsoftem.</footer></div></section>
+</main>
+<div class="hud" aria-hidden="true"><span id="y">Y 64</span><span id="g">Trpaslíci 0/3</span></div>
+<div class="toast" id="toast" role="status"></div>
+<script type="module" src="main.js"></script></body></html>
